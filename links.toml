@@ -50,7 +50,7 @@ section = "community"
 
 [[links]]
 label = "Volunteer application"
-url = "https://forms.gle/LyxUYELDu1dEqNwh9"
+url = "https://docs.google.com/forms/d/e/1FAIpQLScrfHsQ6s7X_rr6mZ0zH2z13iGThn2ASQ5Fl56KGxzLbSpVaw/viewform?pli=1"
 icon = "generic-membership"
 button = "pskc"
 enabled = true
@@ -58,7 +58,7 @@ section = "community"
 
 [[links]]
 label = "Board application"
-url = "https://forms.gle/TXoKSLAftjnpBcNP7"
+url = "https://docs.google.com/forms/d/e/1FAIpQLSc0Pj5z_OkO5SkjWi8jH2iyhtAc7Y6epPmPq6MrngoglqHQqA/viewform"
 icon = "generic-membership"
 button = "pskc"
 enabled = true
