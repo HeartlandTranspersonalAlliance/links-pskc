@@ -49,6 +49,22 @@ enabled = true
 section = "community"
 
 [[links]]
+label = "Volunteer application"
+url = "https://forms.gle/LyxUYELDu1dEqNwh9"
+icon = "generic-membership"
+button = "pskc"
+enabled = true
+section = "community"
+
+[[links]]
+label = "Board application"
+url = "https://forms.gle/TXoKSLAftjnpBcNP7"
+icon = "generic-membership"
+button = "pskc"
+enabled = true
+section = "community"
+
+[[links]]
 label = "Donate to the Cause"
 url = "https://www.zeffy.com/en-US/donation-form/support-the-psychedelic-society-of-kansas-city-championing-education-and-community-engagement-2"
 icon = "zeffy"
